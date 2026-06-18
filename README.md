@@ -1,2 +1,2 @@
 # POS-UI
-pos system
+![UI Screenshot](https://github.com/maheesha999/POS-UI/blob/main/pos2.png)
